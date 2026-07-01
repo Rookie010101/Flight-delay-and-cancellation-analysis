@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=40&pause=1000&color=CC0000&center=true&vCenter=true&width=900&lines=✈️+Flight+Delays+%26+Cancellations;Power+BI+Analytics+Dashboard;2019–2023+US+Domestic+Flights" alt="Typing SVG" />
 
 <br/>
 
