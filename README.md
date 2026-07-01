@@ -1,3 +1,5 @@
+<div align="center">
+
 
 <br/>
 
@@ -12,7 +14,7 @@
 
 > **A 5-page interactive Power BI report analyzing 3 million US domestic flights (2019–2023), delivering insights across airline performance, cancellation causes, route maps, drill-through detail, and 6-month forecasting.**
 >
-> *Data Source: US Bureau of Transportation Statistics (BTS) via Kaggle — Patrick Zelazko*
+> 📦 *Dataset: [Flight Delay and Cancellation Dataset 2019–2023](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023) — Patrick Zelazko · US Bureau of Transportation Statistics (BTS) via Kaggle*
 
 <br/>
 
@@ -361,17 +363,6 @@ On_Time_Rate% =
         0
     )
 
--- Flights delayed above a minimum threshold (used in Trends page)
-Flight Above Min Delay =
-    CALCULATE(
-        COUNT(flights_sample_3m[DEP_DELAY]),
-        flights_sample_3m[DEP_DELAY] >= [Min_Delay_Min]
-    )
-```
-
-#### ⏱️ Delay Metrics
-
-```dax
 -- Average arrival delay in minutes
 Avg Arrival Delay (Min) =
     AVERAGE(flights_sample_3m[ARR_DELAY])
@@ -384,6 +375,7 @@ Avg Dep Delay (Min) =
 
 #### ❌ Cancellation Analysis
 
+```dax
 
 -- Cancellation rate per airline (used in heatmap)
 Cancellation_Rate% =
@@ -393,6 +385,7 @@ Cancellation_Rate% =
         COUNT(flights_sample_3m[FLIGHT_YEAR]),
         0
     )
+```
 
 #### 🔖 Calculated Column
 
@@ -552,7 +545,7 @@ Delay_Status =
 | 🔄 Data Prep | Power Query (M Language) | Column types, Delay_Status classification |
 | 🗺️ Maps | Microsoft Bing Maps | Bubble map + choropleth map |
 | 📅 Forecasting | Power BI Built-in Analytics | 6-month auto-forecast with confidence bands |
-| 🗃️ Data Source | US BTS via Kaggle (Patrick Zelazko) | 3M flight records, 2019–2023 |
+| 🗃️ Data Source | [Kaggle — Patrick Zelazko](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023) (US BTS) | 3M flight records, 2019–2023 |
 
 ---
 
@@ -571,11 +564,29 @@ Delay_Status =
 
 ---
 
+## 🗃️ Dataset
+
+<div align="center">
+
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Flight%20Delay%20%26%20Cancellation%202019--2023-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023)
+
+</div>
+
+| Field | Detail |
+|-------|--------|
+| 📌 **Source** | [Flight Delay and Cancellation Dataset 2019–2023](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023) |
+| 👤 **Author** | Patrick Zelazko |
+| 🏛️ **Origin** | US Bureau of Transportation Statistics (BTS) |
+| 📅 **Period** | January 2019 – December 2023 |
+| ✈️ **Records** | ~3,000,000 domestic flight records |
+| 📂 **Table Name** | `flights_sample_3m` |
+
+---
+
 ## 📁 File Structure
 
 ```
 📦 Flight-Delay-Cancellation-Analytics/
-├── 📊 flights_sample_3m.csv   ← Dataset
 ├── 📊 Flight_delay_and_cancellation_dataset.pbix   ← Power BI source (editable)
 ├── 📄 Flight_delay_and_cancellation.pdf            ← Static export (5 pages)
 ├── 🖼️  ss_pg1.png                                   ← Overview screenshot
@@ -595,7 +606,9 @@ Delay_Status =
 *Flight Delays & Cancellations 2019–2023 · Red & White Skill Education · v1.0*
 
 ![Made with Power BI](https://img.shields.io/badge/Made%20with-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Data](https://img.shields.io/badge/Data-US%20BTS%20via%20Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
+[![Dataset](https://img.shields.io/badge/Dataset-Kaggle%20%7C%20Patrick%20Zelazko-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-July%202026-CC0000?style=flat-square)
 
 </div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=CC0000&height=120&section=footer&animation=fadeIn)
